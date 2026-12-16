@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Projects &amp; Games — Omkesh Narwade</title>
+    <link rel="icon" href="assets/images/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/nav-footer.css">
+    <link rel="stylesheet" href="css/portfolio.css">
+    <link rel="stylesheet" href="css/subpages.css">
+</head>
+<body>
+    <nav id="mainNav" aria-label="Primary Navigation">
+        <a href="index.html" class="logo" aria-label="Home">
+            <img src="assets/images/logo.png" alt="Logo">
+        </a>
+        <div class="menu">
+            <a href="index.html">Home</a>
+            <a href="projects.html" class="active">Projects</a>
+            <a href="skills.html">Skills</a>
+            <a href="certificates.html">Certificates</a>
+            <a href="resume.html">Resume</a>
+            <a href="index.html#contact">Contact</a>
+        </div>
+        <div class="nav-right">
+            <a href="resume.pdf" class="nav-resume" download>PDF ↓</a>
+            <a href="index.html#contact" class="cta">
+                <span class="cta-text">LET'S TALK</span>
+                <div class="cta-box">›</div>
+            </a>
+            <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <div class="mobile-drawer" id="mobileDrawer" aria-label="Mobile Navigation">
+        <a href="index.html">Home <span>→</span></a>
+        <a href="projects.html">Projects <span>→</span></a>
+        <a href="skills.html">Skills <span>→</span></a>
+        <a href="certificates.html">Certificates <span>→</span></a>
+        <a href="resume.html">Resume <span>→</span></a>
+        <a href="index.html#contact">Let's Talk <span>→</span></a>
+    </div>
+
+    <header class="sub-hero">
+        <div class="section-container">
+            <div class="chip">All Projects &amp; Games</div>
+            <h1>Live Websites &amp; Interactive Builds</h1>
+            <p>
+                Explore all 6 production client websites built with WordPress and PHP, plus playable HTML5 games from my interactive lab. Click any card to open it directly.
+            </p>
+            <div class="sub-actions">
+                <a href="index.html" class="btn-outline">← Back to Home</a>
+                <a href="skills.html" class="btn-solid">Explore Skills →</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="sub-section" aria-label="Live Client Websites">
+        <div class="section-container">
+            <div class="sol-head reveal">
+                <div>
+                    <div class="chip">Client Work</div>
+                    <h2>WordPress &amp; PHP Websites</h2>
+                </div>
+                <p class="sol-desc">Glitch Clothing, SitWalker, Fire Safety BS, and AIIC MIT are WordPress-powered; Saturn Media and CSN Explore are custom PHP builds.</p>
+            </div>
+
+            <div class="filter-bar reveal" role="tablist" aria-label="Filter projects by stack">
+                <button type="button" class="filter-btn active" data-filter="all">All (6)</button>
+                <button type="button" class="filter-btn" data-filter="wordpress">WordPress (4)</button>
+                <button type="button" class="filter-btn" data-filter="php">PHP (2)</button>
+            </div>
+
+            <div class="cards" id="projectCards"></div>
+        </div>
+    </section>
+
+    <section class="sub-section alt" aria-label="Playable HTML5 Games">
+        <div class="section-container">
+            <div class="sol-head reveal">
+                <div>
+                    <div class="chip">HTML5 Canvas &amp; JS</div>
+                    <h2>Playable Web Games</h2>
+                </div>
+                <p class="sol-desc">Custom browser games built with HTML5, CSS3, and vanilla JavaScript.</p>
+            </div>
+
+            <div class="games-grid">
+                <a href="games/flappy-bird.html" target="_blank" rel="noopener noreferrer" class="game-card reveal">
+                    <div class="game-card-top"><span class="chip">Arcade</span><span>↗</span></div>
+                    <div><h3>Flappy Bharat</h3><p>Indian-themed flying game with tricolor kite and collectibles.</p></div>
+                </a>
+                <a href="games/pani-puri-challange.html" target="_blank" rel="noopener noreferrer" class="game-card reveal">
+                    <div class="game-card-top"><span class="chip">Reflex</span><span>↗</span></div>
+                    <div><h3>Pani Puri Challenge</h3><p>Fast-paced street food timing challenge built with Canvas.</p></div>
+                </a>
+                <a href="games/snake-game.html" target="_blank" rel="noopener noreferrer" class="game-card reveal">
+                    <div class="game-card-top"><span class="chip">Classic</span><span>↗</span></div>
+                    <div><h3>Snake Bharat</h3><p>Smooth grid-based arcade snake with high-score tracking.</p></div>
+                </a>
+                <a href="games/tetris.html" target="_blank" rel="noopener noreferrer" class="game-card reveal">
+                    <div class="game-card-top"><span class="chip">Puzzle</span><span>↗</span></div>
+                    <div><h3>Tetris Bharat</h3><p>Classic falling-block puzzle with line-clear animations.</p></div>
+                </a>
+                <a href="games/thali-game.html" target="_blank" rel="noopener noreferrer" class="game-card reveal">
+                    <div class="game-card-top"><span class="chip">Strategy</span><span>↗</span></div>
+                    <div><h3>Thali Game</h3><p>Interactive culinary matching and serving game.</p></div>
+                </a>
+                <a href="games/billionaire-quiz.html" target="_blank" rel="noopener noreferrer" class="game-card reveal">
+                    <div class="game-card-top"><span class="chip">Trivia</span><span>↗</span></div>
+                    <div><h3>Billionaire Quiz</h3><p>KBC-style interactive trivia game with lifelines and timers.</p></div>
+                </a>
+                <a href="games/billionare-tycoon.html" target="_blank" rel="noopener noreferrer" class="game-card reveal">
+                    <div class="game-card-top"><span class="chip">Simulation</span><span>↗</span></div>
+                    <div><h3>Billionaire Tycoon</h3><p>Business strategy and resource simulation game.</p></div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="section-container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo" aria-label="Home">
+                        <img src="assets/images/logo.png" alt="Logo">
+                    </a>
+                    <p>Electronics &amp; Computer Engineering student at MIT Aurangabad &amp; Full-Stack Developer.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Pages</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="skills.html">Skills</a></li>
+                        <li><a href="certificates.html">Certificates</a></li>
+                        <li><a href="resume.html">Resume</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Live Websites</h4>
+                    <ul class="footer-links">
+                        <li><a href="https://glitchclothing.com/" target="_blank" rel="noopener noreferrer">Glitch Clothing ↗</a></li>
+                        <li><a href="http://sitwalker.in/" target="_blank" rel="noopener noreferrer">SitWalker ↗</a></li>
+                        <li><a href="https://firesafetybs.in/" target="_blank" rel="noopener noreferrer">Fire Safety BS ↗</a></li>
+                        <li><a href="https://aiic.mit.asia/" target="_blank" rel="noopener noreferrer">AIIC MIT ↗</a></li>
+                        <li><a href="https://saturnmedia.co.in/" target="_blank" rel="noopener noreferrer">Saturn Media ↗</a></li>
+                        <li><a href="https://csnexplore.com/" target="_blank" rel="noopener noreferrer">CSN Explore ↗</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Connect</h4>
+                    <ul class="footer-links">
+                        <li><a href="mailto:omkeshnarwade9@gmail.com">Email ↗</a></li>
+                        <li><a href="https://github.com/omkesh360" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
+                        <li><a href="https://www.linkedin.com/in/omkesh-narwade-6138a5237/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 Omkesh Narwade. All rights reserved.</span>
+                <button type="button" class="back-to-top" id="backToTop">Back to top ↑</button>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/portfolio.js"></script>
+</body>
+</html>

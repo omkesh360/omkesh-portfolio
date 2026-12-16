@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Omkesh Narwade — Creative Developer &amp; Designer</title>
+    <link rel="icon" href="assets/images/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/nav-footer.css">
+    <link rel="stylesheet" href="css/story.css">
+    <link rel="stylesheet" href="css/portfolio.css">
+</head>
+<body>
+    <!-- Fixed Navigation -->
+    <nav id="mainNav" aria-label="Primary Navigation">
+        <a href="#story" class="logo" aria-label="Home">
+            <img src="assets/images/logo.png" alt="Logo">
+        </a>
+        <div class="menu">
+            <a href="#projects">Projects</a>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#games">Games</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <div class="nav-right">
+            <a href="resume.html" class="nav-resume" target="_blank" rel="noopener noreferrer">Resume</a>
+            <a href="#contact" class="cta">
+                <span class="cta-text">LET'S TALK</span>
+                <div class="cta-box">›</div>
+            </a>
+            <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-label="Mobile Navigation">
+        <a href="#projects">Projects <span>→</span></a>
+        <a href="#about">About <span>→</span></a>
+        <a href="#education">Education <span>→</span></a>
+        <a href="#skills">Skills <span>→</span></a>
+        <a href="#certificates">Certificates <span>→</span></a>
+        <a href="#games">Games <span>→</span></a>
+        <a href="resume.html" target="_blank" rel="noopener noreferrer">Resume <span>↗</span></a>
+        <a href="#contact">Let's Talk <span>→</span></a>
+    </div>
+
+    <!-- Pinned 5-Beat Scroll Story -->
+    <div id="story">
+        <div class="stage">
+            <!-- Camera -->
+            <div class="cam" id="cam">
+                <canvas id="cv"></canvas>
+                <img class="plate" src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261106_031618_8ce6dca1-972d-429d-8d13-bf0691c37848.png&w=2400&q=88" alt="Floating moss island">
+                <div class="mist"></div>
+            </div>
+
+            <!-- Fly-in Video -->
+            <video id="push" muted playsinline preload="auto" crossorigin="anonymous" src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261106_025717_906b686d-9a9a-4dea-bab4-ae2454f8390e.mp4"></video>
+
+            <!-- Fog Bank -->
+            <div class="fog">
+                <div class="f0"></div>
+                <div class="f1"></div>
+                <div class="f2"></div>
+            </div>
+
+            <!-- Layer 0: Hero -->
+            <div class="layer" id="L0">
+                <div class="hero-copy">
+                    <div class="chip">Omkesh Narwade · Creative Developer</div>
+                    <h1>
+                        <div class="line"><span>Building Digital</span></div>
+                        <div class="line"><span>Experiences</span></div>
+                    </h1>
+                </div>
+            </div>
+
+            <!-- Front Island Cutout -->
+            <div class="cam camF" id="camF">
+                <img src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261106_031657_baaa3380-5ece-482a-a623-a1838fd7653c.png&w=2400&q=90" alt="">
+            </div>
+
+            <!-- Floating Rock Sprites -->
+            <div class="rock rk1" data-x="-.3" data-y="-.6" data-depth="1.3">
+                <div class="bob">
+                    <img src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261106_025635_82593f6a-1cf7-41c1-94ac-96fb89ebfd1a.png&w=2400&q=85" alt="">
+                </div>
+            </div>
+            <div class="rock rk3" data-x="1" data-y=".55" data-depth="1.8">
+                <div class="bob">
+                    <img src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261106_025635_82593f6a-1cf7-41c1-94ac-96fb89ebfd1a.png&w=2400&q=85" alt="">
+                </div>
+            </div>
+
+            <!-- Layer 1: HUD, Caption & Scroll Hint -->
+            <div class="layer" id="L1">
+                <div class="hud">
+                    <div class="crosshair"></div>
+                    <div class="chip">Full Stack Developer</div>
+                    <pre>EXPERIENCE  5+ YEARS
+PROJECTS    15+ LIVE
+CLIENTS     50+ HAPPY</pre>
+                </div>
+                <div class="caption">
+                    Electronics &amp; Computer Engg.<br>
+                    MIT Aurangabad · Full Stack,<br>
+                    UI/UX &amp; Motion Graphics.
+                </div>
+                <div class="hint" role="button" tabindex="0" aria-label="Scroll to explore">
+                    SCROLL TO EXPLORE
+                    <div class="hint-circle">
+                        <div class="hint-chevron"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Layer 2: Vision -->
+            <div class="layer" id="L2">
+                <div class="vision">
+                    <div class="chip">My Vision</div>
+                    <h2>
+                        <span>From</span> <span>Ideas</span> <span>to</span><br>
+                        <span>Pixel-Perfect,</span><br>
+                        <span>High-Performance</span> <span>Websites</span>
+                    </h2>
+                    <p>
+                        A breakthrough in web design and development,<br>
+                        built for modern businesses.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Layer 3: Accounting & Interactive Hotspots -->
+            <div class="layer" id="L3">
+                <div class="acct">
+                    <span>My</span> <span>project-driven</span> <span>approach</span> <span>translates</span> <span>complex</span> <span>business</span> <span>requirements</span> <span>into</span> <span>scalable,</span> <span>user-friendly</span> <span>solutions</span> <span>—</span> <span>so</span> <span>you</span> <span>can</span> <span>drive</span> <span>measurable</span> <span>results,</span> <span>not</span> <span>just</span> <span>mockups.</span>
+                </div>
+
+                <div class="hotspot" style="left:12%;top:58%" tabindex="0">
+                    <div class="dot"></div>
+                    <div class="label">
+                        E-commerce
+                        <em class="value">
+                            Glitch Clothing
+                            <a class="hotspot-link" href="https://glitchclothing.com/" target="_blank" rel="noopener noreferrer">Visit ↗</a>
+                        </em>
+                    </div>
+                </div>
+                <div class="hotspot" style="left:33%;top:41%" tabindex="0">
+                    <div class="dot"></div>
+                    <div class="label">
+                        Health &amp; Wellness
+                        <em class="value">
+                            SitWalker
+                            <a class="hotspot-link" href="http://sitwalker.in/" target="_blank" rel="noopener noreferrer">Visit ↗</a>
+                        </em>
+                    </div>
+                </div>
+                <div class="hotspot" style="left:70%;top:66%" tabindex="0">
+                    <div class="dot"></div>
+                    <div class="label">
+                        EdTech &amp; Safety
+                        <em class="value">
+                            Fire Safety BS
+                            <a class="hotspot-link" href="https://firesafetybs.in/" target="_blank" rel="noopener noreferrer">Visit ↗</a>
+                        </em>
+                    </div>
+                </div>
+                <div class="hotspot" style="left:83%;top:47%" tabindex="0">
+                    <div class="dot"></div>
+                    <div class="label">
+                        Incubation
+                        <em class="value">
+                            AIIC MIT
+                            <a class="hotspot-link" href="https://aiic.mit.asia/" target="_blank" rel="noopener noreferrer">Visit ↗</a>
+                        </em>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Layer 4: Station -->
+            <div class="layer" id="L4">
+                <div class="cred">
+                    <div class="cred-label">✕ Portfolio 2026</div>
+                    <div>
+                        Professional excellence<br>
+                        for digital transformation
+                    </div>
+                </div>
+
+                <div class="carbon-card">
+                    <h4>Completed Projects<br>Overview</h4>
+                    <div class="carbon-note">Full stack · Production</div>
+                    <span class="carbon-num" id="projNum">0</span>
+                    <span class="carbon-unit">Projects</span>
+                    <div class="carbon-tag">+8 This Year</div>
+                    <svg class="sparkline" width="220" height="70" viewBox="0 0 220 70">
+                        <polyline class="sparkline-path" points="0,60 30,55 60,57 90,44 120,46 150,30 180,24 214,10"/>
+                        <circle cx="90" cy="44" r="2.4" fill="white"/>
+                        <circle cx="150" cy="30" r="2.4" fill="white"/>
+                        <circle cx="214" cy="10" r="3.4" fill="#c6f35c"/>
+                    </svg>
+                    <div class="carbon-footer">Q1 · Q2 · Q3 · Q4</div>
+                </div>
+
+                <div class="feats">
+                    <div class="feat">
+                        <div class="feat-num">01</div>
+                        <div>Responsive Design Excellence</div>
+                        <div class="feat-arrow">→</div>
+                    </div>
+                    <div class="feat">
+                        <div class="feat-num">02</div>
+                        <div>Performance Optimization</div>
+                        <div class="feat-arrow">→</div>
+                    </div>
+                    <div class="feat">
+                        <div class="feat-num">03</div>
+                        <div>SEO &amp; Accessibility Focus</div>
+                        <div class="feat-arrow">→</div>
+                    </div>
+                    <div class="feat">
+                        <div class="feat-num">04</div>
+                        <div>Secure &amp; Scalable Code</div>
+                        <div class="feat-arrow">→</div>
+                    </div>
+                    <div class="feat">
+                        <div class="feat-num">05</div>
+                        <div>Built for Growth &amp; Success</div>
+                        <div class="feat-arrow">→</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Story Progress -->
+            <div class="prog">
+                <div class="prog-bar" id="progBar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Projects / Solutions White Rounded Panel -->
+    <section id="projects" aria-label="Featured Client Projects">
+        <div class="section-container">
+            <div class="sol-head reveal">
+                <div>
+                    <div class="chip">Live Websites</div>
+                    <h2>Real Websites, Real Results</h2>
+                </div>
+                <p class="sol-desc">
+                    From e-commerce storefronts to startup incubators and marketing platforms —
+                    click any project card below to open the live website.
+                </p>
+            </div>
+
+            <div class="filter-bar reveal" role="tablist" aria-label="Filter projects by stack">
+                <button type="button" class="filter-btn active" data-filter="all">All (6)</button>
+                <button type="button" class="filter-btn" data-filter="wordpress">WordPress (4)</button>
+                <button type="button" class="filter-btn" data-filter="php">PHP (2)</button>
+            </div>
+
+            <div class="cards" id="projectCards">
+                <!-- Cards generated dynamically by js/portfolio.js -->
+            </div>
+
+            <div class="stats reveal">
+                <div class="stat">
+                    <div class="stat-num" data-target="15">0</div>
+                    <div class="stat-label">Projects Completed</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-num" data-target="50">0</div>
+                    <div class="stat-label">Happy Clients</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-num" data-target="5">0</div>
+                    <div class="stat-label">Years Experience</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About & Profile Section -->
+    <section id="about" aria-label="About Omkesh Narwade">
+        <div class="section-container">
+            <div class="about-grid">
+                <div class="profile-card reveal">
+                    <span class="float-badge b1">MIT Aurangabad</span>
+                    <span class="float-badge b2">Full Stack</span>
+                    <div class="profile-ring">
+                        <img src="assets/images/profile.jpg" alt="Omkesh Narwade">
+                    </div>
+                    <h3>Omkesh Narwade</h3>
+                    <div class="profile-role">Electronics &amp; Computer Engineering</div>
+                    <div class="social-row">
+                        <a href="https://github.com/omkesh360" target="_blank" rel="noopener noreferrer" class="social-pill">GitHub ↗</a>
+                        <a href="https://www.linkedin.com/in/omkesh-narwade-6138a5237/" target="_blank" rel="noopener noreferrer" class="social-pill">LinkedIn ↗</a>
+                        <a href="https://www.instagram.com/mortal_omkesh360/" target="_blank" rel="noopener noreferrer" class="social-pill">Instagram ↗</a>
+                        <a href="https://twitter.com/omkesh360" target="_blank" rel="noopener noreferrer" class="social-pill">Twitter ↗</a>
+                    </div>
+                    <div class="about-actions">
+                        <a href="resume.html" target="_blank" rel="noopener noreferrer" class="btn-solid">View Resume ↗</a>
+                        <a href="resume.pdf" download class="btn-outline">Download PDF ↓</a>
+                    </div>
+                </div>
+
+                <div class="about-lead reveal">
+                    <div class="chip">About Me</div>
+                    <h2>Engineering clean interfaces built to convert.</h2>
+                    <p>
+                        I'm an Electronics &amp; Computer Engineering student at MIT Aurangabad passionate about full-stack web development, UI/UX design, and interactive motion. Full of energy and always eager to craft innovative solutions for real businesses.
+                    </p>
+                    <div class="pillars">
+                        <div class="pillar-card">
+                            <div class="pillar-num">01</div>
+                            <div>
+                                <h3>Performance-First Architecture</h3>
+                                <p>Sub-second loads, GPU-accelerated motion graphics, and semantic HTML/CSS/JS tuned for Core Web Vitals.</p>
+                            </div>
+                        </div>
+                        <div class="pillar-card">
+                            <div class="pillar-num">02</div>
+                            <div>
+                                <h3>Brand-Matched Visual Craft</h3>
+                                <p>Every storefront, institutional portal, and agency site is tailored to its audience with sharp typography and 3D interactions.</p>
+                            </div>
+                        </div>
+                        <div class="pillar-card">
+                            <div class="pillar-num">03</div>
+                            <div>
+                                <h3>End-to-End Delivery</h3>
+                                <p>From responsive frontends to backend APIs, CMS/WordPress/Shopify setups, and reliable production deployment.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education & Experience Section -->
+    <section id="education" aria-label="Education and Experience">
+        <div class="section-container">
+            <div class="sol-head reveal">
+                <div>
+                    <div class="chip">Education &amp; Experience</div>
+                    <h2>Academic &amp; Industry Journey</h2>
+                </div>
+                <p class="sol-desc">
+                    Blending engineering fundamentals with hands-on digital product delivery and community leadership.
+                </p>
+            </div>
+
+            <div class="edu-exp-grid">
+                <div class="edu-timeline reveal">
+                    <div class="edu-item">
+                        <div class="edu-date">01/2021 – 12/2026</div>
+                        <h3>Bachelor of Technology (BTech)</h3>
+                        <h4>Maharashtra Institute of Technology, Aurangabad</h4>
+                        <p>Electronics and Computer Engineering</p>
+                    </div>
+                    <div class="edu-item">
+                        <div class="edu-date">01/2021 – 12/2022</div>
+                        <h3>Bachelor of Technology (BTech)</h3>
+                        <h4>Dr. Babasaheb Ambedkar Marathwada University, Aurangabad</h4>
+                        <p>Electronics and Computer Engineering</p>
+                    </div>
+                    <div class="edu-item">
+                        <div class="edu-date">Completed</div>
+                        <h3>Higher Secondary Certificate (HSC)</h3>
+                        <h4>Cambridge Junior College, Nanded</h4>
+                        <p>Physics, Chemistry, Mathematics (PCM)</p>
+                    </div>
+                </div>
+
+                <div class="exp-stack reveal">
+                    <div class="exp-card">
+                        <div class="chip">Work Experience</div>
+                        <h3>Young Influencer</h3>
+                        <h4>Unschool · 10/2023 – 11/2023 | India</h4>
+                        <p>Contributed to educational content creation, student outreach, and community engagement initiatives across digital channels.</p>
+                    </div>
+                    <div class="lang-box">
+                        <h4>Languages I Speak</h4>
+                        <div class="skill-tags">
+                            <span class="skill-tag">English (Fluent)</span>
+                            <span class="skill-tag">Hindi (Native)</span>
+                            <span class="skill-tag">Marathi (Native)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills & Tech Stack Section -->
+    <section id="skills" aria-label="Skills and Tech Stack">
+        <div class="section-container">
+            <div class="sol-head reveal">
+                <div>
+                    <div class="chip">Tech Stack</div>
+                    <h2>Tools behind every launch</h2>
+                </div>
+                <a href="skills.html" target="_blank" rel="noopener noreferrer" class="btn-outline">Full Skills Page ↗</a>
+            </div>
+
+            <div class="skills-grid">
+                <div class="skill-box reveal">
+                    <div class="skill-box-head">
+                        <h3>Frontend &amp; Motion</h3>
+                        <span class="mono">01</span>
+                    </div>
+                    <div class="skill-bars">
+                        <div class="skill-bar-row">
+                            <div class="skill-bar-top"><span>HTML5 / CSS3 / Motion</span><span>95%</span></div>
+                            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="95%"></div></div>
+                        </div>
+                        <div class="skill-bar-row">
+                            <div class="skill-bar-top"><span>JavaScript / React / Next.js</span><span>90%</span></div>
+                            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="90%"></div></div>
+                        </div>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">HTML5</span>
+                        <span class="skill-tag">CSS3</span>
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">Next.js</span>
+                        <span class="skill-tag">Vue.js</span>
+                        <span class="skill-tag">TypeScript</span>
+                    </div>
+                </div>
+
+                <div class="skill-box reveal">
+                    <div class="skill-box-head">
+                        <h3>Backend &amp; CMS</h3>
+                        <span class="mono">02</span>
+                    </div>
+                    <div class="skill-bars">
+                        <div class="skill-bar-row">
+                            <div class="skill-bar-top"><span>WordPress / Shopify / PHP</span><span>92%</span></div>
+                            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="92%"></div></div>
+                        </div>
+                        <div class="skill-bar-row">
+                            <div class="skill-bar-top"><span>Node.js / MongoDB / MySQL</span><span>85%</span></div>
+                            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="85%"></div></div>
+                        </div>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">PHP</span>
+                        <span class="skill-tag">WordPress</span>
+                        <span class="skill-tag">Shopify</span>
+                        <span class="skill-tag">MongoDB</span>
+                        <span class="skill-tag">Firebase</span>
+                    </div>
+                </div>
+
+                <div class="skill-box reveal">
+                    <div class="skill-box-head">
+                        <h3>Design &amp; Cloud</h3>
+                        <span class="mono">03</span>
+                    </div>
+                    <div class="skill-bars">
+                        <div class="skill-bar-row">
+                            <div class="skill-bar-top"><span>UI/UX / Photoshop / XD</span><span>88%</span></div>
+                            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="88%"></div></div>
+                        </div>
+                        <div class="skill-bar-row">
+                            <div class="skill-bar-top"><span>Google Cloud / SEO / Python</span><span>84%</span></div>
+                            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="84%"></div></div>
+                        </div>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Photoshop</span>
+                        <span class="skill-tag">Adobe XD</span>
+                        <span class="skill-tag">Google Cloud</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">Technical SEO</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section id="certificates" aria-label="Certificates and Achievements">
+        <div class="section-container">
+            <div class="sol-head reveal">
+                <div>
+                    <div class="chip">Certifications</div>
+                    <h2>Verified Credentials</h2>
+                </div>
+                <a href="certificates.html" target="_blank" rel="noopener noreferrer" class="btn-outline">Explore All Certificates ↗</a>
+            </div>
+
+            <div class="cert-grid">
+                <div class="cert-card reveal">
+                    <div class="cert-issuer">Google Cloud · Coursera</div>
+                    <h3>Digital Transformation with Google Cloud</h3>
+                    <div class="cert-date">Issued Dec 2023</div>
+                </div>
+                <div class="cert-card reveal">
+                    <div class="cert-issuer">Google Cloud</div>
+                    <h3>Infrastructure &amp; Application Modernization</h3>
+                    <div class="cert-date">Google Cloud Certified</div>
+                </div>
+                <div class="cert-card reveal">
+                    <div class="cert-issuer">Google Cloud</div>
+                    <h3>Introduction to Generative AI &amp; LLMs</h3>
+                    <div class="cert-date">Google Cloud Skills</div>
+                </div>
+                <div class="cert-card reveal">
+                    <div class="cert-issuer">TCS iON</div>
+                    <h3>Career Edge — Young Professional</h3>
+                    <div class="cert-date">TCS iON Certified</div>
+                </div>
+                <div class="cert-card reveal">
+                    <div class="cert-issuer">Google</div>
+                    <h3>Fundamentals of Digital Marketing</h3>
+                    <div class="cert-date">Google Digital Garage</div>
+                </div>
+                <div class="cert-card reveal">
+                    <div class="cert-issuer">Python &amp; Data</div>
+                    <h3>Data Science with Python &amp; C++ OOP</h3>
+                    <div class="cert-date">Programming &amp; Analytics</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive HTML5 Games Showcase -->
+    <section id="games" aria-label="Interactive Web Games">
+        <div class="section-container">
+            <div class="sol-head reveal">
+                <div>
+                    <div class="chip">Interactive Lab</div>
+                    <h2>Playable HTML5 Games</h2>
+                </div>
+                <a href="projects.html" target="_blank" rel="noopener noreferrer" class="btn-outline">All Projects &amp; Games ↗</a>
+            </div>
+
+            <div class="games-grid">
+                <a href="games/flappy-bird.html" target="_blank" rel="noopener noreferrer" class="game-card reveal">
+                    <div class="game-card-top">
+                        <span class="chip">Arcade</span>
+                        <span>↗</span>
+                    </div>
+                    <div>
+                        <h3>Flappy Bharat</h3>
+                        <p>Indian-themed flying game with tricolor kite, collectibles, and progressive levels.</p>
+                    </div>
+                </a>
+                <a href="games/pani-puri-challange.html" target="_blank" rel="noopener noreferrer" class="game-card reveal">
+                    <div class="game-card-top">
+                        <span class="chip">Reflex</span>
+                        <span>↗</span>
+                    </div>
+                    <div>
+                        <h3>Pani Puri Challenge</h3>
+                        <p>Fast-paced street food timing challenge built with pure HTML5 Canvas &amp; JS.</p>
+                    </div>
+                </a>
+                <a href="games/snake-game.html" target="_blank" rel="noopener noreferrer" class="game-card reveal">
+                    <div class="game-card-top">
+                        <span class="chip">Classic</span>
+                        <span>↗</span>
+                    </div>
+                    <div>
+                        <h3>Neon Snake</h3>
+                        <p>Smooth grid-based arcade snake with high-score tracking and responsive controls.</p>
+                    </div>
+                </a>
+                <a href="games/tetris.html" target="_blank" rel="noopener noreferrer" class="game-card reveal">
+                    <div class="game-card-top">
+                        <span class="chip">Puzzle</span>
+                        <span>↗</span>
+                    </div>
+                    <div>
+                        <h3>Block Tetris</h3>
+                        <p>Classic falling-block puzzle with line-clear animations and speed scaling.</p>
+                    </div>
+                </a>
+                <a href="games/thali-game.html" target="_blank" rel="noopener noreferrer" class="game-card reveal">
+                    <div class="game-card-top">
+                        <span class="chip">Strategy</span>
+                        <span>↗</span>
+                    </div>
+                    <div>
+                        <h3>Thali Builder</h3>
+                        <p>Interactive culinary matching and serving game with custom SVG/Canvas visuals.</p>
+                    </div>
+                </a>
+                <a href="games/billionaire-quiz.html" target="_blank" rel="noopener noreferrer" class="game-card reveal">
+                    <div class="game-card-top">
+                        <span class="chip">Trivia</span>
+                        <span>↗</span>
+                    </div>
+                    <div>
+                        <h3>Billionaire Quiz</h3>
+                        <p>KBC-style interactive trivia game with lifelines, timers, and sound cues.</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" aria-label="Contact">
+        <div class="section-container">
+            <div class="contact-grid">
+                <div class="contact-info reveal">
+                    <div class="chip">Let's Talk</div>
+                    <h2>Have a project in mind? Let's build it.</h2>
+                    <p>
+                        Whether you need a high-converting WordPress store, a custom PHP platform, or an interactive web experience — connect directly through any channel below.
+                    </p>
+                </div>
+
+                <div class="contact-channels reveal">
+                    <a href="mailto:omkeshnarwade9@gmail.com" class="channel-card primary">
+                        <div class="channel-top">
+                            <span class="channel-label">Direct Email</span>
+                            <span class="channel-arrow">↗</span>
+                        </div>
+                        <div class="channel-value">omkeshnarwade9@gmail.com</div>
+                    </a>
+                    <a href="tel:+918830148125" class="channel-card">
+                        <div class="channel-top">
+                            <span class="channel-label">Phone / WhatsApp</span>
+                            <span class="channel-arrow">↗</span>
+                        </div>
+                        <div class="channel-value">+91 8830 148125</div>
+                    </a>
+                    <a href="https://www.linkedin.com/in/omkesh-narwade-6138a5237/" target="_blank" rel="noopener noreferrer" class="channel-card">
+                        <div class="channel-top">
+                            <span class="channel-label">LinkedIn</span>
+                            <span class="channel-arrow">↗</span>
+                        </div>
+                        <div class="channel-value">Omkesh Narwade</div>
+                    </a>
+                    <a href="https://github.com/omkesh360" target="_blank" rel="noopener noreferrer" class="channel-card">
+                        <div class="channel-top">
+                            <span class="channel-label">GitHub</span>
+                            <span class="channel-arrow">↗</span>
+                        </div>
+                        <div class="channel-value">@omkesh360</div>
+                    </a>
+                    <a href="resume.html" target="_blank" rel="noopener noreferrer" class="channel-card">
+                        <div class="channel-top">
+                            <span class="channel-label">Resume</span>
+                            <span class="channel-arrow">↗</span>
+                        </div>
+                        <div class="channel-value">View &amp; Download CV</div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="section-container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#story" class="logo" aria-label="Home">
+                        <img src="assets/images/logo.png" alt="Logo">
+                    </a>
+                    <p>Electronics &amp; Computer Engineering student at MIT Aurangabad &amp; Full-Stack Developer crafting fast, modern websites and interactive experiences.</p>
+                    <div class="footer-status">
+                        <span class="footer-status-dot"></span>
+                        Available for 2026 projects
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="#story">Home</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#education">Education</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#certificates">Certificates</a></li>
+                        <li><a href="#games">Games</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Live Websites</h4>
+                    <ul class="footer-links">
+                        <li><a href="https://glitchclothing.com/" target="_blank" rel="noopener noreferrer">Glitch Clothing ↗</a></li>
+                        <li><a href="http://sitwalker.in/" target="_blank" rel="noopener noreferrer">SitWalker ↗</a></li>
+                        <li><a href="https://firesafetybs.in/" target="_blank" rel="noopener noreferrer">Fire Safety BS ↗</a></li>
+                        <li><a href="https://aiic.mit.asia/" target="_blank" rel="noopener noreferrer">AIIC MIT ↗</a></li>
+                        <li><a href="https://saturnmedia.co.in/" target="_blank" rel="noopener noreferrer">Saturn Media ↗</a></li>
+                        <li><a href="https://csnexplore.com/" target="_blank" rel="noopener noreferrer">CSN Explore ↗</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Pages &amp; Socials</h4>
+                    <ul class="footer-links">
+                        <li><a href="resume.html" target="_blank" rel="noopener noreferrer">Resume ↗</a></li>
+                        <li><a href="certificates.html" target="_blank" rel="noopener noreferrer">All Certificates ↗</a></li>
+                        <li><a href="skills.html" target="_blank" rel="noopener noreferrer">Skills Matrix ↗</a></li>
+                        <li><a href="https://github.com/omkesh360" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
+                        <li><a href="https://www.linkedin.com/in/omkesh-narwade-6138a5237/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>© 2026 Omkesh Narwade. All rights reserved.</span>
+                <button type="button" class="back-to-top" id="backToTop">
+                    Back to top ↑
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/portfolio.js"></script>
+    <script src="js/story.js"></script>
+</body>
+</html>
